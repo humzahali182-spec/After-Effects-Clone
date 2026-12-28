@@ -8,7 +8,12 @@
 ![Version](https://img.shields.io/badge/version-2.0.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
----
+---👨‍💻 المطور
+humzahali182-spec
+
+📧 البريد الإلكتروني: humzahali182@gmail.com
+
+🐙 GitHub: @humzahali182-spec
 
 ## ✨ المزايا
 
